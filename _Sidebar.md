@@ -4,4 +4,4 @@
 
 [Explicación del proyecto](./Proyecto)
 
-[Arquitectura](./Arquitectura
+[Arquitectura](./Arquitectura)
